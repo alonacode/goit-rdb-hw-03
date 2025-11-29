@@ -1,0 +1,3 @@
+SELECT id, price
+FROM products
+where price between 20 and 100
